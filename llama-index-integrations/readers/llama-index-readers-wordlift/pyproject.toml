@@ -9,7 +9,7 @@ dev = [
     "mypy==0.991",
     "pre-commit==3.2.0",
     "pylint==2.15.10",
-    "pytest==7.2.1",
+    "pytest==8.4.2",
     "pytest-mock==3.11.1",
     "ruff==0.11.11",
     "types-Deprecated>=0.1.0",
@@ -41,7 +41,7 @@ keywords = [
     "wordlift",
 ]
 dependencies = [
-    "langchain>=0.1.4,<0.2",
+    "langchain>=0.1.4,<0.4",
     "graphql-core>=3.2.3,<4",
     "bs4",
     "llama-index-core>=0.13.0,<0.15",
